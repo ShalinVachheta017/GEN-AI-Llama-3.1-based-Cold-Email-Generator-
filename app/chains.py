@@ -62,7 +62,3 @@ class Chain:
         res = chain_email.invoke(
             {"job_description": str(job), "link_list": links})
         return res.content
-
-
-if __name__ == "__main__":
-    print(os.getenv("GROQ_API_KEY"))
